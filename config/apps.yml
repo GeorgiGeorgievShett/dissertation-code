@@ -1,0 +1,8 @@
+apps:
+  lloydsScrape: com.grppl.android.shell.CMBlloydsTSB73
+  nationwideScrape: co.uk.Nationwide.Mobile
+  revolutScrape: com.revolut.revolut
+  wiseScrape: com.transferwise.android
+defaults:
+  lang: en_GB
+  country: gb
