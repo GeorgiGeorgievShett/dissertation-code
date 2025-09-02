@@ -94,8 +94,8 @@ if __name__ == "__main__":
 
 """
 USAGE:
-python src/step_8_a_topic_nmf.py `
-  --in_csv data/derived/reviews_security_prefilter.csv `
-  --out_dir data/derived `
-  --n_topics 8
+python src\step_8_a_topic_nmf.py `
+>>   --in_csv data/derived/reviews_security_prefilter.csv `
+>>   --out_dir data/derived `
+>>   --n_topics 8
   """

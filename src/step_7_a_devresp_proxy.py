@@ -44,7 +44,5 @@ if __name__ == "__main__":
    
 """ 
 USAGE: 
-python src/step_7_devresp_proxy.py 
---dev_csv data/clean/dev_responses.csv 
---out_dir data/derived
+python src/step_7_a_devresp_proxy.py --dev_csv data/clean/dev_responses.csv --out_dir data/derived
 """

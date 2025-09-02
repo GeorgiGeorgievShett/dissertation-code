@@ -1,4 +1,3 @@
-# src2/kappa_make_table.py
 import pandas as pd
 from pathlib import Path
 
@@ -29,3 +28,8 @@ try:
     print("Wrote", out_dir/"table_kappa.tex")
 except Exception:
     pass
+
+"""
+USAGE:
+python src\step_11_kappa_table.py
+"""

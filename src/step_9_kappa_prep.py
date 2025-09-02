@@ -70,7 +70,7 @@ if __name__ == "__main__":
 
 """
 USAGE:
-python src/step_kappa_9_prep.py `
+python src/step_9_kappa_prep.py `
   --in_csv data/derived/reviews_security_prefilter.csv `
   --out_dir data/clean `
   --n_total 400 `

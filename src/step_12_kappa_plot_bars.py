@@ -18,3 +18,10 @@ for metric in ["kappa_presence","ac1_presence"]:
     plt.savefig(fig_dir/f"{metric}_by_aspect_presence.png", dpi=200)
     plt.close()
 print("Saved figures to", fig_dir)
+
+
+"""
+USAGE:
+python src\step_12_kappa_plot_bars.py
+
+"""

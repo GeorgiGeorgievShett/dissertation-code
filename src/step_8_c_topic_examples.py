@@ -1,4 +1,3 @@
-# src2/step_8b_topic_examples.py
 #!/usr/bin/env python3
 import argparse
 from pathlib import Path

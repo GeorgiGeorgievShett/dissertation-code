@@ -106,8 +106,8 @@ if __name__ == "__main__":
 """
 USAGE:
 python src/step_13_a_kappa_apply_silver.py `
-  --r1_csv data/kappa/annotation_rater1.csv `
-  --r2_csv data/kappa/annotation_rater2.csv `
-  --out_csv data/derived/kappa/annotation_silver.csv `
-  --strategy prefer_agree_else_r1
+>>   --r1_csv data/clean/annotation_rater1.csv `
+>>   --r2_csv data/clean/annotation_rater2.csv `
+>>   --out_csv data/derived/kappa/annotation_silver.csv `
+>>   --strategy prefer_agree_else_r1
   """
